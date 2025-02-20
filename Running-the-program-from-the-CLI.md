@@ -1,4 +1,4 @@
-# Running the program requires you to ope the terminal. If you are completely lost consider reading [Official Ubuntu terminal tutorial](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
+# Running the program requires you to open the terminal. If you are completely lost consider reading [Official Ubuntu terminal tutorial](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
 
 Here's a quick run down if you want to get straight to point:
 1. Use `cd` to navigate to the folder the program is in.
