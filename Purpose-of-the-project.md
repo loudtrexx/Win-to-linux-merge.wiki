@@ -1,0 +1,3 @@
+When Windows 11 was launched Microsoft said that older devices/devices without TPM (__Trusted Platform Module__) wouldn't be officially supported. Due to this many people are faced with a choice: Keep running Windows 10 or move to Linux. Many consider the latter to be not an option because of the learning curve with the _command line_ and new _desktop environment_. With this project any new comer can easily get their windows files moved to their new linux installation as well as to try and show that the CLI interface is not that scary especially if you are following a trusted guide like this wiki.
+
+ 
