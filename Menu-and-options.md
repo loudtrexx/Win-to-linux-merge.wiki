@@ -1,5 +1,7 @@
 After all is set and done you should land over to a menu that looks something like this: 
+
 ![image](https://github.com/user-attachments/assets/64e84915-7d41-4454-8285-c03216f6d9b8)
+
 This is the main menu that allows you to choose an action you want to perform. Input is takes as a number for example if i want to check for Windows installations i'd input "1". Bellow includes explanation for all of the options.
 
 1. Check for Windows installations  
