@@ -1,6 +1,5 @@
-After running the program it'll check if you are running the Linux kernel. If the program detects something else than the Linux kernel, it gives out a statement like "You are running {os} {version} this program is made for GNU/Linux" and exits the script. 
+After running the program it'll check if you are running the Linux kernel. If the program detects something else than the Linux kernel, it gives out a statement like "You are running {os} {version} this program is made for GNU/Linux" and exits the script. Why this check? Because the program is made with linux in mind (gives the name Windows **TO** Linux) and there's no reason for CLI program to be on Windows or OS X.
 
-After successfully verifying you are running Linux kernel, the script will check if you are running it as superuser. 
+After successfully verifying you are running Linux kernel, the script will check if you are running it as superuser. First calling up the `whoami` command and checking if it matches to "root". If that is not the case, the program will prompt to rerun the program as superuser. After checking the username, the program will try to create a folder `/root/test/` to check if you have the appropriate read and write permissions as to avoid any problems with read and write permissions. After the check is done, It'll either say "Permission denied" and prompt to rerun the program or it'll successfully create the test folder as well as remove it afterwards. **WARNING The script will rename the folder to 'test1' if it already exists. Having both 'test' and 'test1' folders in the directory at once will cause the script to fail. Please manually remove the 'test' folder if that is the case.**
+ 
 
-
-Why these checks? Because the program is made with linux in mind (gives the name Windows **TO** Linux) and there's no reason for CLI program to be on Windows or OS X.
