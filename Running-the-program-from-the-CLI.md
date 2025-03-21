@@ -2,9 +2,9 @@
 
 Here's a quick run down if you want to get straight to point:
 1. Use `cd` to navigate to the folder the program is in.
-2. Run the program with `sudo Win-to-linux-merge.appimage` as of now there's no compiled appimage since the program is yet to be completed.
-3. Type your user account's password when prompted to
-4. program should start right up.
+2. Run the program with `./Win-to-linux-merge` as of now there's no compiled executable since the program is yet to be completed.
+3. program should start right up.
 
+Please open issues entry if you encounter an error on something.
 
 
